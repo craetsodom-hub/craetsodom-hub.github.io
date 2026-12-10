@@ -12,4 +12,7 @@
     button.addEventListener('click', () => window.Paddle.Checkout.open({ items: [{ priceId: prices[button.dataset.price], quantity: 1 }] }));
   }
   document.getElementById('notOnSale')?.remove();
+  // Arriving from a buy button in the extension: go straight to the payment form.
+  const chosen = prices[query.get('plan')];
+  if (chosen) window.Paddle.Checkout.open({ items: [{ priceId: chosen, quantity: 1 }] });
 })();
