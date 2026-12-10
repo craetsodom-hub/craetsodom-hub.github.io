@@ -1,6 +1,6 @@
 // Public values only. Buy buttons stay hidden until both are filled in.
 window.VPS = {
-  onSale: false, // set true once extension 1.2.0 is live in the Chrome Web Store; until then only ?test shows the buy buttons
+  onSale: true, // false hides the buy buttons (?test still shows them)
   clientToken: 'live_3e302984641c3ed4df76d4712dc', // Paddle → Developer tools → Authentication → client-side token (public by design)
   server: 'https://vp-sniper-license.pages.dev', // the license server address
   prices: {
